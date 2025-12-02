@@ -10,4 +10,4 @@
 </html>
 
 //  resources/views/welcome.blade.php
-//
+//  This is the main Blade template that loads the Vue.js application.  
